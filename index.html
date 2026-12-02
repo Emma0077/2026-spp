@@ -400,6 +400,31 @@
 .scene-copy:has(.viz-tile:nth-child(4)) .viz-strip{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:2vh}.scene-copy:has(.viz-tile:nth-child(4)) .viz-tile{min-height:clamp(90px,13vh,145px);flex-direction:row;text-align:left;padding:10px 14px;gap:12px}.scene-copy:has(.viz-tile:nth-child(4)) .viz-icon{flex-shrink:0}
 @media(prefers-reduced-motion:reduce){.viz-icon{animation:none}}
 @media(max-width:700px){.scene-copy:has(.viz-strip){left:7%;width:55%}.viz-strip{gap:5px;margin-top:2vh}.viz-tile{min-height:75px;padding:6px 3px;border-radius:9px}.viz-tile strong{font-size:10px}.viz-tile small{font-size:9px}.viz-icon{width:25px;height:25px}.scene-copy:has(.viz-tile:nth-child(4)) .viz-tile{min-height:65px;padding:6px;gap:5px}.goal-copy .report-card .viz-icon{width:23px;height:23px}.goal-copy .report-card p{font-size:clamp(10px,2vw,15px)}}
+
+/* Unified heading position and slide entrance motion */
+.scene-copy:not(.cover-copy){top:18%;transform:none}.goal-copy{top:18%}
+.goal-copy .report-label,.scene-copy .report-label{font-size:clamp(15px,1.3vw,23px);line-height:1.35;margin:0 0 1.8vh}
+.goal-copy h2{margin:.15em 0 .35em;font-size:clamp(23px,2.2vw,39px)}
+.goal-copy .report-core{padding:clamp(12px,1vw,18px);margin:1vh 0 1.5vh}
+.goal-copy .report-core p{font-size:clamp(16px,1.25vw,22px)}
+.goal-copy .report-card{padding:clamp(10px,.9vw,16px)}
+.goal-copy .report-card p{font-size:clamp(15px,1.2vw,21px)}
+.scene-copy:has(.viz-tile:nth-child(4)) .viz-strip{gap:clamp(10px,1vw,16px);margin-top:2vh}
+.scene-copy:has(.viz-tile:nth-child(4)) .viz-tile{min-height:clamp(118px,17vh,180px);padding:clamp(12px,1vw,20px);gap:clamp(12px,1.1vw,20px)}
+.scene-copy:has(.viz-tile:nth-child(4)) .viz-tile strong{font-size:clamp(15px,1.18vw,21px)}
+.scene-copy:has(.viz-tile:nth-child(4)) .viz-tile small{font-size:clamp(11px,.84vw,15px)}
+.viz-icon{position:relative;isolation:isolate;animation:none;filter:none}
+.viz-icon::before{content:"";position:absolute;inset:-28%;border-radius:50%;background:radial-gradient(circle,currentColor 0%,transparent 70%);opacity:.12;filter:blur(9px);z-index:-1;animation:halo-breathe 3.4s ease-in-out infinite}
+.viz-icon svg{filter:drop-shadow(0 0 5px currentColor);animation:icon-breathe 3.4s ease-in-out infinite}
+@keyframes halo-breathe{0%,100%{opacity:.10;transform:scale(.86)}50%{opacity:.42;transform:scale(1.15)}}
+@keyframes icon-breathe{0%,100%{opacity:.75;filter:drop-shadow(0 0 3px currentColor)}50%{opacity:1;filter:drop-shadow(0 0 12px currentColor)}}
+.slide.active .scene-copy>*:not(.viz-strip),.slide.active .goal-copy>*,.slide.active .viz-tile{animation:arrive .7s cubic-bezier(.2,.7,.2,1) both}
+.slide.active .scene-copy .report-title{animation-delay:.07s}.slide.active .scene-copy .report-lead{animation-delay:.14s}.slide.active .viz-tile:nth-child(1){animation-delay:.16s}.slide.active .viz-tile:nth-child(2){animation-delay:.24s}.slide.active .viz-tile:nth-child(3){animation-delay:.32s}.slide.active .viz-tile:nth-child(4){animation-delay:.40s}.slide.active .goal-copy .report-core{animation-delay:.12s}.slide.active .goal-copy .report-grid{animation-delay:.20s}
+.slide.active .report-scene{animation:scene-arrive .85s ease-out both}
+@keyframes arrive{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes scene-arrive{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:700px){.scene-copy:not(.cover-copy),.goal-copy{top:14%}.goal-copy h2{font-size:clamp(18px,3.5vw,27px)}.scene-copy:has(.viz-tile:nth-child(4)) .viz-tile{min-height:70px;padding:6px}.scene-copy:has(.viz-tile:nth-child(4)) .viz-tile strong{font-size:clamp(10px,2vw,15px)}.scene-copy:has(.viz-tile:nth-child(4)) .viz-tile small{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.slide.active .scene-copy>*,.slide.active .goal-copy>*,.slide.active .viz-tile,.slide.active .report-scene,.viz-icon::before,.viz-icon svg{animation:none!important}}
 </style>
 </head>
 <body>
