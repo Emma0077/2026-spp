@@ -437,6 +437,10 @@
 .slide.active:first-child .scene-motion-wrap{animation:gentle-scene-loop 9s ease-in-out infinite}
 @keyframes gentle-scene-loop{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-.35%,.12%) scale(1.025)}}
 @media(prefers-reduced-motion:reduce){.slide.active .scene-motion-wrap{animation:none}}
+
+.slide:first-child .scene-copy{width:54%}
+.slide:first-child .scene-copy .report-title{font-size:clamp(48px,5.1vw,90px);font-weight:850;line-height:1.13;letter-spacing:-.055em;white-space:nowrap;text-shadow:0 3px 25px rgba(0,0,0,.38)}
+@media(max-width:700px){.slide:first-child .scene-copy{width:57%}.slide:first-child .scene-copy .report-title{font-size:clamp(29px,5.6vw,48px);white-space:normal}}
 </style>
 </head>
 <body>
