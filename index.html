@@ -365,47 +365,27 @@
 .report-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,10,20,.88),rgba(18,12,24,.72) 65%,rgba(18,12,24,.52))}
 @media(max-width:700px){.report-content{width:88vw}.report-title{font-size:clamp(26px,7vw,44px)}.report-lead{font-size:clamp(16px,4vw,23px)}.report-grid{gap:8px}.report-card,.report-core{padding:12px;border-radius:14px}.report-card p,.report-core p{font-size:clamp(11px,2.5vw,16px)}.report-card strong{font-size:clamp(13px,3.2vw,20px)}.report-flow{font-size:11px}.report-label{font-size:12px}}
 
+
+.slide{background:radial-gradient(ellipse at 78% 49%,#473342 0%,#281a25 41%,#171117 100%)}
+.report-scene{position:absolute;right:5%;bottom:5%;width:46%;height:78%;object-fit:contain;filter:drop-shadow(0 22px 38px #0007);pointer-events:none}
+.scene-copy{position:absolute;left:8%;top:50%;transform:translateY(-50%);width:48%;z-index:2;color:white;word-break:keep-all}
+.scene-copy .report-title{font-size:clamp(32px,4.5vw,76px);line-height:1.2}.scene-copy .report-lead{font-size:clamp(18px,2vw,32px);font-weight:500;line-height:1.55;margin:2vh 0}
+.scene-copy .report-sub{font-size:clamp(16px,1.6vw,26px);line-height:1.7;color:#e5dbe1}.scene-copy .report-label{margin-bottom:2.4vh}.scene-copy .tagline{font-size:clamp(15px,1.2vw,21px);color:#ff9acb;margin-top:3vh}
+.scene-list{list-style:none;padding:0;margin:2vh 0;display:grid;gap:1vh}.scene-list li{font-size:clamp(16px,1.5vw,25px);line-height:1.4;color:#eee}.scene-list li:before{content:'•';color:#ff58ae;margin-right:.65em}
+.goal-scene{opacity:.75;right:0;bottom:5%;width:35%;height:56%}.goal-copy{position:absolute;top:9%;left:7%;width:86%;z-index:2;color:white}.goal-copy h2{font-size:clamp(24px,3.2vw,53px);line-height:1.25;margin:.2em 0}.goal-copy .report-core{max-width:76%;background:#1a111bcc;margin:2vh 0}.goal-copy .report-grid{width:76%;gap:1vw}.goal-copy .report-card{padding:clamp(12px,1.3vw,22px)}.goal-copy .report-card strong{font-size:clamp(16px,1.65vw,27px)}
+@media(max-width:700px){.scene-copy{left:8%;width:55%}.report-scene{width:45%;right:1%;height:65%}.scene-copy .report-title{font-size:clamp(25px,5vw,38px)}.scene-copy .report-lead,.scene-copy .report-sub,.scene-list li{font-size:clamp(13px,2.6vw,19px)}.goal-scene{opacity:.28}.goal-copy .report-grid,.goal-copy .report-core{width:100%;max-width:100%}}
 </style>
 </head>
 <body>
 
 <div class="stage" id="stage">
   <div class="slides">
-    <section class="slide active">
-      <div class="slide-bg slide-bg-video"><video class="bg-video" autoplay loop muted playsinline poster="assets/hero_ga_z_diorama_mixed.png" style="object-position:18% 100%"><source src="assets/hero_cover_loop_4k.mp4" type="video/mp4"></video></div>
-      <div class="report-shade"></div><div class="slide-content"><div class="report-content report-cover float-text">
-        <div class="report-label">WORK INNOVATION CoE · 2026. 12</div>
-        <h1 class="report-title">서비스생산시스템<br>변화 관리 현황</h1>
-        <p class="report-date">MANAGEMENT REPORT &nbsp; · &nbsp; 2026. 12. 14</p>
-      </div></div>
-    </section>
-    <section class="slide">
-      <div class="slide-bg" style="background-image:url('assets/diorama_stage04_3steps.png');background-size:cover;background-position:center"></div>
-      <div class="report-shade"></div><div class="slide-content"><div class="report-content">
-        <div class="report-label">01 · 변화 관리의 목표</div>
-        <h2 class="report-lead">적용 대상 조직들이 서비스생산시스템을<br>긍정적으로 받아들이고 이해해서 조직에 적용하는 것</h2>
-        <div class="report-core"><div class="report-label">Core Message</div><p>서비스가 가고 있는 전체 맥락(Context)과 의도를 이해하며, 협업하는 일방식으로 <b>내재화되도록 돕는 현장 밀착형 실행 지원 체계</b>를 지향합니다.</p></div>
-        <div class="report-grid">
-          <div class="report-card"><span class="n">01</span><strong>CONTEXT</strong><p>전체 흐름과 변화의 의도를 같은 언어로 이해</p><span class="report-flow">이해 → 시도 → 반복</span></div>
-          <div class="report-card"><span class="n">02</span><strong>ACTION</strong><p>Gate·산출물·협업을 업무 속에서 직접 실행</p><span class="report-flow">이해 → 시도 → 반복</span></div>
-          <div class="report-card"><span class="n">03</span><strong>CAPABILITY</strong><p>PO와 OCR 조직이 스스로 운영할 역량 확보</p><span class="report-flow">이해 → 시도 → 반복</span></div>
-        </div>
-      </div></div>
-    </section>
-    <section class="slide">
-      <div class="slide-bg slide-bg-video"><video class="bg-video" autoplay loop muted playsinline poster="assets/diorama_stage06_team_pitch.png"><source src="assets/team_pitch_loop_4k.mp4" type="video/mp4"></video></div>
-      <div class="report-shade"></div><div class="slide-content"><div class="report-content">
-        <div class="report-label">02 · '26년 변화 관리 활동 1/2</div>
-        <h2 class="report-title">교육·온보딩에서 전사 확산과 동기 부여까지</h2>
-        <p class="report-sub">서비스생산시스템을 이해하고 실제 프로젝트에서 경험하도록 변화 접점을 넓혔습니다.</p>
-        <div class="report-grid four">
-          <div class="report-card"><span class="n">01</span><strong>101 워크샵</strong><p>서비스생산시스템 전체 흐름과 역할을 직접 경험하는 참여형 교육</p></div>
-          <div class="report-card"><span class="n">02</span><strong>현장 밀착지원</strong><p>익시오·AICC 중심 프로젝트 단위 온보딩으로 초기 적용의 시행착오를 최소화</p></div>
-          <div class="report-card"><span class="n">03</span><strong>인식 개선 및 전사 확산</strong><p>① BP 발굴·전파 &nbsp; ② 전사 전파 (홍보 콘텐츠·이메일/트리고)<br>③ 월간서생시 &nbsp; ④ OSCA</p></div>
-          <div class="report-card"><span class="n">04</span><strong>모티베이션 · 동기 부여</strong><p>Cheer up과 난제 포상으로 새로운 시도와 문제 해결을 인정</p></div>
-        </div>
-      </div></div>
-    </section>
+<section class="slide active"><img class="report-scene" src="assets/cover.png" alt="함께 프로젝트를 진행하는 동료들의 3D 일러스트"><div class="scene-copy"><div class="report-label">WORK INNOVATION CoE · 2026. 12</div><h1 class="report-title">서비스생산시스템<br>변화 관리 현황</h1><p class="tagline">MANAGEMENT REPORT &nbsp; · &nbsp; 2026. 12. 14</p></div></section>
+<section class="slide"><img class="report-scene goal-scene" src="assets/goal.png" alt="계획을 함께 논의하는 동료들의 3D 일러스트"><div class="goal-copy"><div class="report-label">01 · 변화 관리의 목표</div><h2>적용 대상 조직들이 서비스생산시스템을<br>긍정적으로 받아들이고 이해해서 조직에 적용하는 것</h2><div class="report-core"><div class="report-label">Core Message</div><p>서비스가 가고 있는 전체 맥락(Context)과 의도를 이해하며, 협업하는 일방식으로 <b>내재화되도록 돕는 현장 밀착형 실행 지원 체계</b>를 지향합니다.</p></div><div class="report-grid"><div class="report-card"><span class="n">01</span><strong>CONTEXT</strong><p>전체 흐름과 변화의 의도를 같은 언어로 이해</p><span class="report-flow">이해 → 시도 → 반복</span></div><div class="report-card"><span class="n">02</span><strong>ACTION</strong><p>Gate·산출물·협업을 업무 속에서 직접 실행</p><span class="report-flow">이해 → 시도 → 반복</span></div><div class="report-card"><span class="n">03</span><strong>CAPABILITY</strong><p>PO와 OCR 조직이 스스로 운영할 역량 확보</p><span class="report-flow">이해 → 시도 → 반복</span></div></div></div></section>
+<section class="slide"><img class="report-scene" src="assets/workshop.png" alt="워크숍에서 함께 배우는 동료들"><div class="scene-copy"><div class="report-label">02 · '26년 변화 관리 활동 1/2 &nbsp; / &nbsp; 01</div><h2 class="report-title">101 워크샵</h2><p class="report-lead">서비스생산시스템 전체 흐름과 역할을<br>직접 경험하는 참여형 교육</p><p class="tagline">이해하고 · 경험하고 · 함께 배우기</p></div></section>
+<section class="slide"><img class="report-scene" src="assets/support.png" alt="프로젝트 적용을 함께 살펴보는 동료들"><div class="scene-copy"><div class="report-label">02 · '26년 변화 관리 활동 1/2 &nbsp; / &nbsp; 02</div><h2 class="report-title">현장 밀착지원</h2><p class="report-lead">익시오·AICC 중심 프로젝트 단위 온보딩으로<br>초기 적용의 시행착오를 최소화</p><p class="tagline">현장에서 함께 적용하고 실행하기</p></div></section>
+<section class="slide"><img class="report-scene" src="assets/communication.png" alt="아이디어와 소식을 공유하는 동료들"><div class="scene-copy"><div class="report-label">02 · '26년 변화 관리 활동 1/2 &nbsp; / &nbsp; 03</div><h2 class="report-title">인식 개선 및<br>전사 확산</h2><ul class="scene-list"><li>BP 발굴·전파</li><li>전사 전파 (홍보 콘텐츠·이메일/트리고)</li><li>월간서생시</li><li>OSCA</li></ul></div></section>
+<section class="slide"><img class="report-scene" src="assets/celebration.png" alt="성과를 함께 축하하는 동료들"><div class="scene-copy"><div class="report-label">02 · '26년 변화 관리 활동 1/2 &nbsp; / &nbsp; 04</div><h2 class="report-title">모티베이션 ·<br>동기 부여</h2><p class="report-lead">Cheer up과 난제 포상으로<br>새로운 시도와 문제 해결을 인정</p><p class="tagline">도전을 응원하고 함께 성장하기</p></div></section>
   </div>
 
   <button class="nav-btn nav-prev" aria-label="이전 슬라이드">‹</button>
