@@ -532,6 +532,11 @@
 .video-layout .report-label{font-size:clamp(18px,1.65vw,30px);line-height:1.25;margin:0 0 1.8vh}
 .presentation-video{width:min(100%, 142.22vh);height:auto;max-width:100%;max-height:80vh;object-fit:contain;aspect-ratio:16/9;align-self:center}
 @media(max-width:900px){.video-layout{top:8%;left:7%;width:86%;height:86%}.presentation-video{width:100%;max-height:76vh}}
+
+/* Align the video heading with the centered content on slide 2. */
+.video-slide .video-layout{left:50%;transform:translateX(-50%);width:min(86%,1600px);top:10%}
+.video-slide .video-layout .report-label{font-size:clamp(18px,1.65vw,30px);line-height:1.25;margin:0 0 1.8vh}
+@media(max-width:900px){.video-slide .video-layout{left:50%;transform:translateX(-50%);width:86%;top:8%}}
 </style>
 </head>
 <body>
