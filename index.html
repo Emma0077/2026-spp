@@ -558,6 +558,10 @@
 .review-column ol{gap:clamp(7px,.9vh,12px)}
 .video-slide .presentation-video{max-height:72vh}
 @media(max-width:900px){:root{--section-gap:clamp(7px,1.5vh,14px)}.slide:not(:first-child) .scene-copy.goal-layout,.results-slide .results-wrap,.review-slide .review-wrap,.video-slide .video-layout{top:50%;transform:translate(-50%,-50%);max-height:92%}.video-slide .presentation-video{max-height:73vh}}
+
+/* Keep the player itself exactly 16:9, within the available slide height. */
+.video-slide .presentation-video{width:min(100%,calc(68vh * 16 / 9));height:auto;aspect-ratio:16 / 9;max-width:100%;max-height:none;object-fit:contain;align-self:center;flex-shrink:0}
+@media(max-width:900px){.video-slide .presentation-video{width:min(100%,calc(68vh * 16 / 9));height:auto;max-height:none}}
 </style>
 </head>
 <body>
