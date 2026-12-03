@@ -459,6 +459,14 @@
 .change-arrow{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:clamp(33px,3vw,52px);height:clamp(33px,3vw,52px);border-radius:50%;display:grid;place-items:center;color:var(--accent);background:#292230;border:1px solid color-mix(in srgb,var(--accent) 42%,transparent);box-shadow:0 0 20px color-mix(in srgb,var(--accent) 18%,transparent)}.change-arrow svg{width:52%;height:52%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.slide.active .change-arrow{animation:arrow-in .55s .85s ease-out both}@keyframes arrow-in{from{opacity:0;transform:translate(-65%,-50%)}to{opacity:1;transform:translate(-50%,-50%)}}@media(prefers-reduced-motion:reduce){.slide.active .change-arrow{animation:none}}
 
 .change-arrow{width:clamp(42px,3.8vw,64px);height:clamp(42px,3.8vw,64px);background:#211925;border:2px solid var(--accent);box-shadow:0 0 15px color-mix(in srgb,var(--accent) 35%,transparent),0 4px 12px #0008;color:var(--accent)}.change-arrow svg{width:62%;height:62%;stroke-width:3.2}
+
+/* Empty chart, first reading, arrow, then second reading. */
+.slide.active .bar.before{animation:grow-bar 1s cubic-bezier(.2,.75,.2,1) .8s both}
+.slide.active .bar.after{animation:grow-bar 1s cubic-bezier(.2,.75,.2,1) 2.9s both}
+.slide.active .change-arrow{animation:arrow-in .55s 2.15s ease-out both}
+.slide.active .metric-head>span{animation:metric-reveal .45s 3.85s ease-out both}
+@keyframes metric-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.slide.active .bar.before,.slide.active .bar.after,.slide.active .change-arrow,.slide.active .metric-head>span{animation:none!important}}
 </style>
 </head>
 <body>
