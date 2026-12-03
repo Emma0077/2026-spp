@@ -519,6 +519,13 @@
 .slide:nth-child(2) .goal-layout .report-title{white-space:nowrap}
 .slide:nth-child(2) .goal-layout .viz-strip{width:100%}
 @media(max-width:900px){.slide:nth-child(2) .scene-copy.goal-layout{width:86%}.slide:nth-child(2) .goal-layout .report-title{white-space:normal}}
+
+.video-layout{position:absolute;inset:8% 8% 10%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vh}.video-layout .report-label{align-self:flex-start;margin:0}.presentation-video{display:block;max-width:100%;max-height:76vh;width:auto;aspect-ratio:16/9;background:#000;border-radius:18px;box-shadow:0 18px 50px #0008;outline-offset:4px}
+
+.video-layout{position:absolute;inset:auto;top:10%;left:7%;width:86%;height:80%;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:2vh}
+.video-layout .report-label{font-size:clamp(18px,1.65vw,30px);line-height:1.25;margin:0;color:#ff54ad;font-weight:800;letter-spacing:.14em}
+.presentation-video{align-self:center;width:auto;height:auto;max-width:100%;max-height:68vh;aspect-ratio:16/9;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:#000;box-shadow:0 15px 45px #0005}
+@media(max-width:900px){.video-layout{top:8%;left:7%;width:86%;height:84%}.presentation-video{max-height:70vh}}
 </style>
 </head>
 <body>
@@ -535,6 +542,7 @@
 <section class="slide"><div class="scene-motion-wrap"><img class="report-scene" src="assets/infrastructure.png" alt="인프라 지원을 함께 논의하는 동료들"></div><div class="scene-copy new-content"><div class="report-label">02 · '26년 변화 관리 활동 &nbsp; / &nbsp; 05</div><h2 class="report-title">일할 때 바로 쓰는 인프라</h2><p class="report-lead">현장의 실행을 지원하는 도구·가이드 제작</p><div class="viz-strip new-cards cards-4"><div class="viz-tile blue"><span class="viz-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="15"/><path d="M9 24h30M24 9c-7 6-7 24 0 30M24 9c7 6 7 24 0 30"/></svg></span><div><strong>서생시 Hub</strong><small>포털 구축</small></div></div><div class="viz-tile gold"><span class="viz-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="32" height="29" rx="4"/><path d="M15 18h18M15 24h8M15 30h13M29 29l3 3 6-7"/></svg></span><div><strong>FAQ</strong><small>채널 개설 · FAQ Agent 개발</small></div></div><div class="viz-tile pink"><span class="viz-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="6"/><circle cx="32" cy="20" r="5"/><path d="M7 38c0-8 5-12 11-12s11 4 11 12M28 28c7-2 13 3 13 10"/></svg></span><div><strong>AI Agent</strong><small>SRM·PRD 생성 Agent 개발</small></div></div><div class="viz-tile violet"><span class="viz-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19l19-9 19 9-19 9zM12 23v10c7 6 17 6 24 0V23M43 19v11"/></svg></span><div><strong>운영 가이드</strong><small>Gate 운영 등 실무 가이드 개발</small></div></div></div></div></section><section class="slide"><div class="scene-motion-wrap"><img class="report-scene" src="assets/improvement.png" alt="현장의 문제를 드러내고 개선 LOOP로 연결을 함께 논의하는 동료들"></div><div class="scene-copy new-content"><div class="report-label">02 · '26년 변화 관리 활동 &nbsp; / &nbsp; 06</div><h2 class="report-title">개선 루프 구축</h2><p class="report-lead">현장의 문제를 드러내고 개선 LOOP로 연결</p><div class="viz-strip new-cards cards-3"><div class="viz-tile blue"><span class="viz-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5v6M11 11l4 4M37 11l-4 4M8 25h6M34 25h6M18 32h12M20 37h8"/><path d="M16 24a8 8 0 1 1 16 0c0 4-4 6-4 9h-8c0-3-4-5-4-9z"/></svg></span><div><strong>경영회의 아젠다 주관</strong><small>핵심 이슈를 의사결정으로 연결</small></div></div><div class="viz-tile gold"><span class="viz-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 35l10-10 7 6 13-16M31 15h8v8"/><path d="M8 9v30h32"/></svg></span><div><strong>다큐멘터리</strong><small>현장의 실제 실행과 Pain Point 관찰</small></div></div><div class="viz-tile pink"><span class="viz-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="24" r="4"/><circle cx="37" cy="11" r="4"/><circle cx="37" cy="37" r="4"/><path d="M15 22l18-9M15 26l18 9"/></svg></span><div><strong>변화관리 서베이</strong><small>인식·행동 변화를 측정하고 개선</small></div></div></div></div></section>
 
 -->
+<section class="slide video-slide"><div class="video-layout"><div class="report-label">02 · &#39;26년 변화 관리 활동</div><video class="presentation-video" controls playsinline preload="metadata" aria-label="서비스생산시스템 변화 관리 영상"><source src="assets/service-change-2026.mp4" type="video/mp4">브라우저가 영상 재생을 지원하지 않습니다.</video></div></section>
 <section class="slide results-slide"><div class="results-wrap"><div class="report-label">03 · '26년 핵심 성과 &nbsp; / &nbsp; 01</div><h2 class="results-title">서비스생산시스템 변화 관리 성과</h2><p class="results-intro">서비스생산시스템에 대한 서베이 결과</p><div class="metrics">
 <div class="metric metric-blue"><div class="metric-head"><h3>서비스생산시스템 적용 수준</h3><span>+1.19점</span></div><div class="chart" role="img" aria-label="서비스생산시스템 적용 수준: 최초 5.35점, 이후 6.54점, 10점 만점"><div class="axis"><span>10</span><span>5</span><span>0</span></div><div class="plot"><div class="gridline top"></div><div class="gridline middle"></div><div class="bar before" style="--value:53.5%"><span>5.35</span></div><div class="bar after" style="--value:65.4%"><span>6.54</span></div><div class="change-arrow" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 16h20M19 10l6 6-6 6"/></svg></div></div></div></div>
 <div class="metric metric-pink"><div class="metric-head"><h3>고객가치 향상에 기여할 수 있다는 인식</h3><span>+0.88점</span></div><div class="chart" role="img" aria-label="고객가치 향상에 기여할 수 있다는 인식: 최초 6.61점, 이후 7.49점, 10점 만점"><div class="axis"><span>10</span><span>5</span><span>0</span></div><div class="plot"><div class="gridline top"></div><div class="gridline middle"></div><div class="bar before" style="--value:66.1%"><span>6.61</span></div><div class="bar after" style="--value:74.9%"><span>7.49</span></div><div class="change-arrow" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 16h20M19 10l6 6-6 6"/></svg></div></div></div></div></div></div></section>
@@ -572,6 +580,8 @@
   function goTo(index){
     index = Math.max(0, Math.min(total - 1, index));
     if(index === current) return;
+    var outgoingVideo = slides[current].querySelector('.presentation-video');
+    if(outgoingVideo) outgoingVideo.pause();
     slides[current].classList.remove('active');
     slides[index].classList.add('active');
     dotEls.forEach(function(d, i){ d.classList.toggle('on', i === index); });
@@ -582,6 +592,7 @@
   function prev(){ goTo(current - 1); }
 
   document.addEventListener('keydown', function(e){
+    if (e.target.closest && e.target.closest('.presentation-video')) return;
     switch(e.key){
       case 'ArrowRight': case 'ArrowDown': case 'PageDown': case ' ':
         e.preventDefault(); next(); break;
@@ -617,7 +628,7 @@
   document.getElementById('fsBtn').addEventListener('click', function(e){ e.stopPropagation(); toggleFullscreen(); });
 
   document.getElementById('stage').addEventListener('click', function(e){
-    if(e.target.closest('.nav-btn') || e.target.closest('.dots')) return;
+    if(e.target.closest('.nav-btn') || e.target.closest('.dots') || e.target.closest('.presentation-video') || e.target.closest('.fs-btn')) return;
     next();
   });
 })();
