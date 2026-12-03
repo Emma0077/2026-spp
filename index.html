@@ -467,6 +467,17 @@
 .slide.active .metric-head>span{animation:metric-reveal .45s 3.85s ease-out both}
 @keyframes metric-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.slide.active .bar.before,.slide.active .bar.after,.slide.active .change-arrow,.slide.active .metric-head>span{animation:none!important}}
+
+/* Complete the left chart before introducing the right chart. */
+.slide.active .metric-blue .bar.before{animation:grow-bar .8s cubic-bezier(.2,.75,.2,1) .7s both}
+.slide.active .metric-blue .change-arrow{animation:arrow-in .4s 1.65s ease-out both}
+.slide.active .metric-blue .bar.after{animation:grow-bar .8s cubic-bezier(.2,.75,.2,1) 2.15s both}
+.slide.active .metric-blue .metric-head>span{animation:metric-reveal .4s 2.95s ease-out both}
+.slide.active .metric-pink .bar.before{animation:grow-bar .8s cubic-bezier(.2,.75,.2,1) 3.65s both}
+.slide.active .metric-pink .change-arrow{animation:arrow-in .4s 4.6s ease-out both}
+.slide.active .metric-pink .bar.after{animation:grow-bar .8s cubic-bezier(.2,.75,.2,1) 5.1s both}
+.slide.active .metric-pink .metric-head>span{animation:metric-reveal .4s 5.9s ease-out both}
+@media(prefers-reduced-motion:reduce){.slide.active .metric .bar.before,.slide.active .metric .bar.after,.slide.active .metric .change-arrow,.slide.active .metric .metric-head>span{animation:none!important}}
 </style>
 </head>
 <body>
