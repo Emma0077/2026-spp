@@ -526,6 +526,12 @@
 .video-layout .report-label{font-size:clamp(18px,1.65vw,30px);line-height:1.25;margin:0;color:#ff54ad;font-weight:800;letter-spacing:.14em}
 .presentation-video{align-self:center;width:auto;height:auto;max-width:100%;max-height:68vh;aspect-ratio:16/9;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:#000;box-shadow:0 15px 45px #0005}
 @media(max-width:900px){.video-layout{top:8%;left:7%;width:86%;height:84%}.presentation-video{max-height:70vh}}
+
+/* Match the content-page heading alignment and make the video fill the available space. */
+.video-layout{top:10%;left:7%;width:86%;height:84%;gap:1.5vh}
+.video-layout .report-label{font-size:clamp(18px,1.65vw,30px);line-height:1.25;margin:0 0 1.8vh}
+.presentation-video{width:min(100%, 142.22vh);height:auto;max-width:100%;max-height:80vh;object-fit:contain;aspect-ratio:16/9;align-self:center}
+@media(max-width:900px){.video-layout{top:8%;left:7%;width:86%;height:86%}.presentation-video{width:100%;max-height:76vh}}
 </style>
 </head>
 <body>
